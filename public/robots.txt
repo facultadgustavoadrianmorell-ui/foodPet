@@ -1,0 +1,15 @@
+# public/robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://petfood.com/sitemap.xml
+
+# No indexar páginas privadas
+Disallow: /dashboard
+Disallow: /checkout
+Disallow: /cart
+
+# No indexar archivos de sistema
+Disallow: /api/
+Disallow: /admin/
